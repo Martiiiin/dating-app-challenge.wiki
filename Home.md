@@ -28,6 +28,10 @@ We have also made use of policies to allow the selected users of the app to have
 
 ![Messaging 3](https://i.ibb.co/xLQP1fH/messaging-3.png)
 
+![Admin](https://i.ibb.co/pRLxPYZ/admin.png)
+
+![Admin 2](https://i.ibb.co/0cy8Jdz/admin-2.png)
+
 
 
 
