@@ -20,8 +20,6 @@ We have also made use of policies to allow the selected users of the app to have
 
 ![Photo pending validation](https://i.ibb.co/PZnVYkG/pending-validation.png)
 
-![Photo pending validation 2](https://i.ibb.co/fMC8hVr/pending-validation-2.png)
-
 ![Messaging](https://i.ibb.co/JvC783p/messaging.png)
 
 ![Messaging 2](https://i.ibb.co/Sc7ryrc/messaging-2.png)
@@ -31,6 +29,12 @@ We have also made use of policies to allow the selected users of the app to have
 ![Admin](https://i.ibb.co/pRLxPYZ/admin.png)
 
 ![Admin 2](https://i.ibb.co/0cy8Jdz/admin-2.png)
+
+![Photo validation](https://i.ibb.co/xSzGPYv/photo-validation.png)
+
+![Photo validated](https://i.ibb.co/q9Yg2Gn/photo-validated.png)
+
+![Photo validated 2](https://i.ibb.co/Bf4X35G/photo-validated2.png)
 
 
 
