@@ -18,5 +18,12 @@ We have also made use of policies to allow the selected users of the app to have
 
 ![Profile photo changed](https://i.ibb.co/Q8rgsYC/profile-photos2.png)
 
+![Photo pending validation](https://i.ibb.co/PZnVYkG/pending-validation.png)
+
+![Photo pending validation 2](https://i.ibb.co/fMC8hVr/pending-validation-2.png)
+
+
+
+
 
 
