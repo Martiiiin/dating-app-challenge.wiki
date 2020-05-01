@@ -22,6 +22,12 @@ We have also made use of policies to allow the selected users of the app to have
 
 ![Photo pending validation 2](https://i.ibb.co/fMC8hVr/pending-validation-2.png)
 
+![Messaging](https://i.ibb.co/JvC783p/messaging.png)
+
+![Messaging 2](https://i.ibb.co/Sc7ryrc/messaging-2.png)
+
+![Messaging 3](https://i.ibb.co/xLQP1fH/messaging-3.png)
+
 
 
 
