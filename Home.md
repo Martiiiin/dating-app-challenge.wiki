@@ -8,11 +8,15 @@ For storing images, we have made use of a cloud storage service (Cloudinary), wh
 
 We have also made use of policies to allow the selected users of the app to have admin or moderator roles. This way, the images uploaded by users need for validation before other users can actually see them. The moderators are the ones who can, via a photo moderation panel, validate photos uploaded by other users. Admins can change the roles of other users.
 
-![](https://i.ibb.co/kc2dfZj/intro.png)
+![Home](https://i.ibb.co/kc2dfZj/intro.png)
 
-![](https://i.ibb.co/wpx75nX/matches.png)
+![List](https://i.ibb.co/wpx75nX/matches.png)
 
-![](https://i.ibb.co/TKcHHsX/profile.png)
+![Profile](https://i.ibb.co/TKcHHsX/profile.png)
 
-![](https://i.ibb.co/Q8rgsYC/profile-photos2.png)
+![Profile photos](https://i.ibb.co/7rW61Jb/profile-photos.png)
+
+![Profile photo changed](https://i.ibb.co/Q8rgsYC/profile-photos2.png)
+
+
 
