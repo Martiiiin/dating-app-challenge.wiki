@@ -2,7 +2,7 @@ This is the final project of an Udemy course, which is about building an API wit
 
 When completed, users should be able to register, login (using JWT), observe a list of candidates that match a set of parameters fixed by the users, update their profile, read other people's profiles, upload photos, send messages to and receive messages from other users, and like other users.
 
-For database connection and data manipulation, we use ENTITY FRAMEWORK (an object-relational mapper). For user-wise data manipulation, we make use or the IDENTITY framework (both of them are included as part of the ASP.NET framework).
+For database connection and data manipulation, we use ENTITY FRAMEWORK (an object-relational mapper). For user-wise data manipulation, we make use or the IDENTITY module (both of them are included as part of the ASP.NET framework).
 
 For storing images, we have made use of a cloud storage service (Cloudinary), which we interfaced with .NET via an API provided by Cloudinary itself.
 
@@ -11,4 +11,8 @@ We have also made use of policies to allow the selected users of the app to have
 ![](https://i.ibb.co/kc2dfZj/intro.png)
 
 ![](https://i.ibb.co/wpx75nX/matches.png)
+
+![](https://i.ibb.co/TKcHHsX/profile.png)
+
+![](https://i.ibb.co/Q8rgsYC/profile-photos2.png)
 
