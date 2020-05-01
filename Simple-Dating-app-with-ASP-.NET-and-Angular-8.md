@@ -20,10 +20,10 @@ We have also made use of policies to allow the selected users of the app to have
 ## The photos tab, where the user can update and delete photos, as well as set a photo as her main
 ![Profile photos](https://i.ibb.co/7rW61Jb/profile-photos.png)
 
-## Here, the user changed her main photo
+## The logged-in user changed her main photo
 ![Profile photo changed](https://i.ibb.co/Q8rgsYC/profile-photos2.png)
 
-## The user just uploaded a photo, which requires validation before other users can see it
+## The user just uploaded two photos, which a moderator has to validate before other users can see them
 ![Photo pending validation](https://i.ibb.co/PZnVYkG/pending-validation.png)
 
 ## The messaging system. Lola is sending a couple of messages to Duke
@@ -35,15 +35,16 @@ We have also made use of policies to allow the selected users of the app to have
 ## Duke responds to Lola's messages
 ![Messaging 3](https://i.ibb.co/xLQP1fH/messaging-3.png)
 
-## The admin panel, where she can change user privileges
+## The admin panel, where we can change user privileges
 ![Admin](https://i.ibb.co/pRLxPYZ/admin.png)
 
 ## Observing the privileges of user Annmarie
 ![Admin 2](https://i.ibb.co/0cy8Jdz/admin-2.png)
 
-## Photo validation panel. Duke recently uploaded a photo featuring the Joker, let's validate it
+## Photo validation panel. Duke recently uploaded a photo featuring the Joker
 ![Photo validation](https://i.ibb.co/xSzGPYv/photo-validation.png)
 
+## Let's validate it by clicking on "Accept"
 ![Photo validated](https://i.ibb.co/q9Yg2Gn/photo-validated.png)
 
 ## Now other users can see this new photo, also Duke can set it as its main
