@@ -8,6 +8,8 @@ For storing images, we have made use of a cloud storage service (Cloudinary), wh
 
 We have also made use of policies to allow the selected users of the app to have admin or moderator roles. This way, the images uploaded by users need for validation before other users can actually see them. The moderators are the ones who can, via a photo moderation panel, validate photos uploaded by other users. Admins can change the roles of other users.
 
+We used several complementary resources to build this project like Bootstrap for styling, NGX-Boostrap for dynamic Boostrap components made in Angular (Boostrap uses JQuery by default) among others.
+
 ## This is the index page of the project, what an unlogged user sees by default.
 ![Home](https://i.ibb.co/kc2dfZj/intro.png)
 
